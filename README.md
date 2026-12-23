@@ -1,11 +1,10 @@
-
 # Student Portal - Cybersecurity Threat Modeling
 
 ## Project Overview
 
 This project presents a beginner-friendly cybersecurity threat model and risk assessment for a fictional university Student Portal.
 
-The purpose is to identify security risks, understand possible attacks, evaluate their impact, and recommend defensive security controls.
+The purpose is to identify security risks, understand possible threats, evaluate their impact, and recommend appropriate defensive security controls.
 
 ## Project Objectives
 
@@ -39,7 +38,7 @@ This project uses the STRIDE methodology:
 
 Risks are evaluated using:
 
-Risk Score = Likelihood x Impact
+**Risk Score = Likelihood × Impact**
 
 Each factor is scored from 1 to 5.
 
@@ -50,39 +49,34 @@ Each factor is scored from 1 to 5.
 - STRIDE threat analysis
 - Risk register
 - Prioritized security hardening checklist
-- Verification plan
-
-## Scope and Safety
-
-This is a fictional educational scenario.
-
-No real university systems, accounts, or databases are accessed or tested.
-
-## Author
-
-Cybersecurity Learning Project
+- Security verification plan
 
 ## Repository Structure
 
 ```text
 Student-Portal-Threat-Model/
+│
 ├── README.md
+│
 ├── diagrams/
-│   └── threat-model.md
+│   ├── threat-model.md
+│   └── threat-model-image.png
+│
 ├── documentation/
 │   ├── system-overview.md
 │   ├── stride-analysis.md
 │   ├── risk-register.md
 │   └── hardening-checklist.md
+│
 └── evidence/
     └── verification-plan.md
 ```
 
 ## Key Findings
 
-The assessment identified six major security threats.
+The assessment identified six major security threat categories.
 
-The highest-rated risk is unauthorized disclosure of student information, with a risk score of 20 out of 25.
+The highest-rated risk is unauthorized disclosure of student information, with a risk score of **20 out of 25 (Critical)**.
 
 The recommended security priorities are:
 
@@ -90,9 +84,24 @@ The recommended security priorities are:
 2. Strengthen authentication.
 3. Enforce access permissions.
 4. Protect academic records.
-5. Improve monitoring and availability.
+5. Improve security monitoring and availability.
 
-## Limitations
+## Scope and Safety
 
-This is a conceptual threat model based on a fictional university portal. The risks and controls have not been validated against a real production application.
+This is a conceptual threat model based on a fictional university portal.
 
+No real university systems, accounts, or databases were accessed or tested.
+
+The proposed security controls have not been validated against a real production application.
+
+## Conclusion
+
+This project demonstrates the application of cybersecurity threat modeling, STRIDE analysis, risk assessment, and defensive security recommendations.
+
+It provides a structured approach to identifying potential vulnerabilities and prioritizing appropriate security controls.
+
+## Author
+
+**Eyerusalem Berihun**
+
+GitHub: https://github.com/eyutaa
